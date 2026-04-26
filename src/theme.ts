@@ -461,26 +461,26 @@ export function makeTheme(name: string, kind: "light"|"dark", c: Roles): VSCodeT
       // ========================================
       // MARKDOWN
       // ========================================
-      { scope: "markup.heading", settings: { foreground: c.syntax.tag } },
-      { scope: ["markup.heading punctuation.definition.heading","entity.name.section"], settings: { foreground: c.syntax.func } },
-      { scope: "entity.name.section.markdown", settings: { foreground: c.syntax.tag } },
-      { scope: "punctuation.definition.heading.markdown", settings: { foreground: c.syntax.tag } },
-      { scope: "markup.heading.setext", settings: { foreground: c.syntax.punctuation } },
-      { scope: ["markup.heading.setext.1.markdown","markup.heading.setext.2.markdown"], settings: { foreground: c.syntax.tag } },
+      { scope: "markup.heading", settings: { foreground: c.markdown?.heading ?? c.syntax.tag, fontStyle: "bold" } },
+      { scope: ["markup.heading punctuation.definition.heading","entity.name.section"], settings: { foreground: c.markdown?.heading ?? c.syntax.func, fontStyle: "bold" } },
+      { scope: "entity.name.section.markdown", settings: { foreground: c.markdown?.heading ?? c.syntax.tag, fontStyle: "bold" } },
+      { scope: "punctuation.definition.heading.markdown", settings: { foreground: c.markdown?.heading ?? c.syntax.tag, fontStyle: "bold" } },
+      { scope: "markup.heading.setext", settings: { foreground: c.markdown?.heading ?? c.syntax.punctuation, fontStyle: "bold" } },
+      { scope: ["markup.heading.setext.1.markdown","markup.heading.setext.2.markdown"], settings: { foreground: c.markdown?.heading ?? c.syntax.tag, fontStyle: "bold" } },
 
-      { scope: ["markup.bold","todo.bold"], settings: { foreground: c.syntax.constant } },
-      { scope: "punctuation.definition.bold", settings: { foreground: c.syntax.namespace } },
-      { scope: "punctuation.definition.bold.markdown", settings: { foreground: c.syntax.constant } },
+      { scope: ["markup.bold","todo.bold"], settings: { foreground: c.markdown?.bold ?? c.syntax.constant } },
+      { scope: "punctuation.definition.bold", settings: { foreground: c.markdown?.bold ?? c.syntax.namespace } },
+      { scope: "punctuation.definition.bold.markdown", settings: { foreground: c.markdown?.bold ?? c.syntax.constant } },
 
-      { scope: ["markup.italic","punctuation.definition.italic","todo.emphasis"], settings: { foreground: c.syntax.keyword, fontStyle: "italic" } },
-      { scope: "emphasis md", settings: { foreground: c.syntax.keyword } },
+      { scope: ["markup.italic","punctuation.definition.italic","todo.emphasis"], settings: { foreground: c.markdown?.italic ?? c.syntax.keyword, fontStyle: "italic" } },
+      { scope: "emphasis md", settings: { foreground: c.markdown?.italic ?? c.syntax.keyword } },
       { scope: "markup.italic.markdown", settings: { fontStyle: "italic" } },
 
-      { scope: ["markup.underline.link.markdown","markup.underline.link.image.markdown"], settings: { foreground: c.syntax.keyword } },
-      { scope: ["string.other.link.title.markdown","string.other.link.description.markdown"], settings: { foreground: c.syntax.func } },
-      { scope: "punctuation.definition.metadata.markdown", settings: { foreground: c.syntax.tag } },
+      { scope: ["markup.underline.link.markdown","markup.underline.link.image.markdown"], settings: { foreground: c.markdown?.link ?? c.syntax.keyword } },
+      { scope: ["string.other.link.title.markdown","string.other.link.description.markdown"], settings: { foreground: c.markdown?.link ?? c.syntax.func } },
+      { scope: "punctuation.definition.metadata.markdown", settings: { foreground: c.markdown?.heading ?? c.syntax.tag } },
 
-      { scope: ["markup.inline.raw.markdown","markup.inline.raw.string.markdown"], settings: { foreground: c.syntax.string } },
+      { scope: ["markup.inline.raw.markdown","markup.inline.raw.string.markdown"], settings: { foreground: c.markdown?.codeInline ?? c.syntax.string, fontStyle: "italic" } },
 
       { scope: "punctuation.definition.list.begin.markdown", settings: { foreground: c.syntax.tag } },
       { scope: "punctuation.definition.list.markdown", settings: { foreground: c.syntax.tag } },

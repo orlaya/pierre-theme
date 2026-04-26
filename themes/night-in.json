@@ -1589,7 +1589,8 @@
     {
       "scope": "markup.heading",
       "settings": {
-        "foreground": "#b8b2ac"
+        "foreground": "#b8aa8b",
+        "fontStyle": "bold"
       }
     },
     {
@@ -1598,25 +1599,29 @@
         "entity.name.section"
       ],
       "settings": {
-        "foreground": "#f3a86c"
+        "foreground": "#b8aa8b",
+        "fontStyle": "bold"
       }
     },
     {
       "scope": "entity.name.section.markdown",
       "settings": {
-        "foreground": "#b8b2ac"
+        "foreground": "#b8aa8b",
+        "fontStyle": "bold"
       }
     },
     {
       "scope": "punctuation.definition.heading.markdown",
       "settings": {
-        "foreground": "#b8b2ac"
+        "foreground": "#b8aa8b",
+        "fontStyle": "bold"
       }
     },
     {
       "scope": "markup.heading.setext",
       "settings": {
-        "foreground": "#1a1a1a"
+        "foreground": "#b8aa8b",
+        "fontStyle": "bold"
       }
     },
     {
@@ -1625,7 +1630,8 @@
         "markup.heading.setext.2.markdown"
       ],
       "settings": {
-        "foreground": "#b8b2ac"
+        "foreground": "#b8aa8b",
+        "fontStyle": "bold"
       }
     },
     {
@@ -1640,7 +1646,7 @@
     {
       "scope": "punctuation.definition.bold",
       "settings": {
-        "foreground": "#b8b2ac"
+        "foreground": "#f3a86c"
       }
     },
     {
@@ -1656,14 +1662,14 @@
         "todo.emphasis"
       ],
       "settings": {
-        "foreground": "#dba0d8",
+        "foreground": "#f3a86c",
         "fontStyle": "italic"
       }
     },
     {
       "scope": "emphasis md",
       "settings": {
-        "foreground": "#dba0d8"
+        "foreground": "#f3a86c"
       }
     },
     {
@@ -1678,7 +1684,7 @@
         "markup.underline.link.image.markdown"
       ],
       "settings": {
-        "foreground": "#dba0d8"
+        "foreground": "#7badaf"
       }
     },
     {
@@ -1687,13 +1693,13 @@
         "string.other.link.description.markdown"
       ],
       "settings": {
-        "foreground": "#f3a86c"
+        "foreground": "#7badaf"
       }
     },
     {
       "scope": "punctuation.definition.metadata.markdown",
       "settings": {
-        "foreground": "#b8b2ac"
+        "foreground": "#b8aa8b"
       }
     },
     {
@@ -1702,7 +1708,8 @@
         "markup.inline.raw.string.markdown"
       ],
       "settings": {
-        "foreground": "#cfc9c3"
+        "foreground": "#ab8d76",
+        "fontStyle": "italic"
       }
     },
     {

@@ -4,24 +4,24 @@ import { light as rolesLight, dark as rolesDark } from "./palette";
 import { night_in } from "./night-in";
 import { makeTheme } from "./theme";
 import { makeZedThemeFamily } from "./zed-theme";
-import { convertRolesToP3 } from "./color-p3";
+// import { convertRolesToP3 } from "./color-p3";
 
 mkdirSync("themes", { recursive: true });
 mkdirSync("zed/themes", { recursive: true });
 
 // Convert palettes to Display P3 color space
-const rolesLightP3 = convertRolesToP3(rolesLight);
-const rolesDarkP3 = convertRolesToP3(rolesDark);
+// const rolesLightP3 = convertRolesToP3(rolesLight);
+// const rolesDarkP3 = convertRolesToP3(rolesDark);
 
 // ============================================
 // VS Code Themes
 // ============================================
 const vscodeThemes = [
    { file: "themes/night-in.json", theme: makeTheme("Night In", "dark", night_in) },
-  { file: "themes/pierre-light.json", theme: makeTheme("Pierre Light", "light", rolesLight) },
-  { file: "themes/pierre-dark.json",  theme: makeTheme("Pierre Dark",  "dark",  rolesDark)  },
-  { file: "themes/pierre-light-vibrant.json", theme: makeTheme("Pierre Light Vibrant", "light", rolesLightP3) },
-  { file: "themes/pierre-dark-vibrant.json",  theme: makeTheme("Pierre Dark Vibrant",  "dark",  rolesDarkP3)  }
+  // { file: "themes/pierre-light.json", theme: makeTheme("Pierre Light", "light", rolesLight) },
+  // { file: "themes/pierre-dark.json",  theme: makeTheme("Pierre Dark",  "dark",  rolesDark)  },
+  // { file: "themes/pierre-light-vibrant.json", theme: makeTheme("Pierre Light Vibrant", "light", rolesLightP3) },
+  // { file: "themes/pierre-dark-vibrant.json",  theme: makeTheme("Pierre Dark Vibrant",  "dark",  rolesDarkP3)  }
 ];
 
 for (const {file, theme} of vscodeThemes) {

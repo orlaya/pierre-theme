@@ -12,6 +12,8 @@ const my = {
    white: '#cfc9c3',
    builtin_type: '#EDDDE7',
    cream: '#f2d2b1',
+   heading: '#b8aa8b',
+   code_inline: '#ab8d76',
 
 }
 export const night_in: Roles = {
@@ -69,6 +71,13 @@ export const night_in: Roles = {
     invalid: gray["020"],
     tag: my.fg,
     attribute: my.cream,
+  },
+  markdown: {
+    heading: my.heading,
+    bold: my.orange,
+    italic: my.orange,
+    codeInline: my.code_inline,
+    link: my.blue,
   },
   ansi: {
     black: gray["1000"],

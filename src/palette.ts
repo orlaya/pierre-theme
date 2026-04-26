@@ -217,6 +217,13 @@ export type Roles = {
     parameter: string; namespace: string; decorator: string;
     escape: string; invalid: string; tag: string; attribute: string;
   };
+  markdown?: {
+    heading?: string;
+    bold?: string;
+    italic?: string;
+    codeInline?: string;
+    link?: string;
+  };
   ansi: {
     black: string; red: string; green: string; yellow: string;
     blue: string; magenta: string; cyan: string; white: string;
