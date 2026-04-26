@@ -1,0 +1,65 @@
+{
+  "dark": {
+    //
+    //
+    //
+    "bg": "#2e2e2e",
+    // "context": "",
+    // "contextHover": "",
+    // "contextNumber": "",
+    // "separator": "",
+    // "buffer": "",
+
+    //
+    //
+    //
+    //
+    "addition": "#383B33",
+    "additionNumber": "#383B33",
+    // "additionHover": "",
+    "additionEmphasis": "#333B2C",
+    "additionColor": "#cae28f",
+    "additionNumberFg": "#b8b2ac",
+
+    //
+    //
+    //
+    //
+    "deletion": "#423632",
+    "deletionNumber": "#403734",
+    // "deletionHover": "",
+    "deletionEmphasis": "#362C28",
+    "deletionColor": "#d36c6c",
+    "deletionNumberFg": "#b8b2ac",
+
+    //
+    //
+    //
+    "modifiedColor": "#f3a86c",
+
+    //
+    //
+    //
+    "numberFg": "#b8b2ac",
+
+    //
+    //
+    //
+    // "conflictMarker": "",
+    // "conflictMarkerNumber": "",
+    // "conflictMarkerFg": "",
+    // "conflictCurrent": "",
+    // "conflictCurrentNumber": "",
+    // "conflictBase": "",
+    // "conflictBaseNumber": "",
+    // "conflictIncoming": "",
+    // "conflictIncomingNumber": "",
+
+    //
+    //
+    //
+    // "selectionColor": "",
+    // "selection": "",
+    // "selectionNumber": "",
+  },
+}

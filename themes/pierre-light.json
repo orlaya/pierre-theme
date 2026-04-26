@@ -106,7 +106,8 @@
         "punctuation.definition.comment"
       ],
       "settings": {
-        "foreground": "#84848A"
+        "foreground": "#84848A",
+        "fontStyle": "italic"
       }
     },
     {
@@ -121,7 +122,8 @@
         "constant.other.symbol"
       ],
       "settings": {
-        "foreground": "#199f43"
+        "foreground": "#199f43",
+        "fontStyle": "italic"
       }
     },
     {
@@ -228,13 +230,18 @@
     {
       "scope": [
         "variable.other.readwrite",
-        "meta.object-literal.key",
         "support.variable.property",
         "support.variable.object.process",
         "support.variable.object.node"
       ],
       "settings": {
         "foreground": "#d47628"
+      }
+    },
+    {
+      "scope": "meta.object-literal.key",
+      "settings": {
+        "foreground": "#79797F"
       }
     },
     {
@@ -308,8 +315,7 @@
       "scope": [
         "support.type",
         "entity.name.type",
-        "entity.name.class",
-        "storage.type"
+        "entity.name.class"
       ],
       "settings": {
         "foreground": "#c635e4"
@@ -362,6 +368,12 @@
       "scope": "keyword.operator",
       "settings": {
         "foreground": "#79797F"
+      }
+    },
+    {
+      "scope": "keyword.operator.arrow",
+      "settings": {
+        "foreground": "#08c0ef"
       }
     },
     {
@@ -566,7 +578,7 @@
     {
       "scope": "meta.property.object",
       "settings": {
-        "foreground": "#d47628"
+        "foreground": "#79797F"
       }
     },
     {

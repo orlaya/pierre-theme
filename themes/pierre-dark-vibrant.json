@@ -106,7 +106,8 @@
         "punctuation.definition.comment"
       ],
       "settings": {
-        "foreground": "color(display-p3 0.517647 0.517647 0.539124)"
+        "foreground": "color(display-p3 0.517647 0.517647 0.539124)",
+        "fontStyle": "italic"
       }
     },
     {
@@ -121,7 +122,8 @@
         "constant.other.symbol"
       ],
       "settings": {
-        "foreground": "color(display-p3 0.451324 0.823458 0.446819)"
+        "foreground": "color(display-p3 0.451324 0.823458 0.446819)",
+        "fontStyle": "italic"
       }
     },
     {
@@ -228,13 +230,18 @@
     {
       "scope": [
         "variable.other.readwrite",
-        "meta.object-literal.key",
         "support.variable.property",
         "support.variable.object.process",
         "support.variable.object.node"
       ],
       "settings": {
         "foreground": "color(display-p3 1.000000 0.688063 0.418777)"
+      }
+    },
+    {
+      "scope": "meta.object-literal.key",
+      "settings": {
+        "foreground": "color(display-p3 0.678431 0.678431 0.692733)"
       }
     },
     {
@@ -308,8 +315,7 @@
       "scope": [
         "support.type",
         "entity.name.type",
-        "entity.name.class",
-        "storage.type"
+        "entity.name.class"
       ],
       "settings": {
         "foreground": "color(display-p3 0.829375 0.434619 0.954315)"
@@ -362,6 +368,12 @@
       "scope": "keyword.operator",
       "settings": {
         "foreground": "color(display-p3 0.474510 0.474510 0.495991)"
+      }
+    },
+    {
+      "scope": "keyword.operator.arrow",
+      "settings": {
+        "foreground": "color(display-p3 0.327292 0.790977 0.995660)"
       }
     },
     {
@@ -566,7 +578,7 @@
     {
       "scope": "meta.property.object",
       "settings": {
-        "foreground": "color(display-p3 1.000000 0.688063 0.418777)"
+        "foreground": "color(display-p3 0.678431 0.678431 0.692733)"
       }
     },
     {

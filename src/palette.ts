@@ -1,6 +1,6 @@
 // src/palette.ts
 
-const gray = {
+export const gray = {
   "020":"#fbfbfb",
   "040":"#f9f9f9",
   "060":"#f8f8f8",
@@ -23,7 +23,7 @@ const gray = {
   "1040":"#070707"
 };
 
-const red = {
+export const red = {
   "050":"#ffedea",
   "100":"#ffdbd6",
   "200":"#ffb7ae",
@@ -37,7 +37,7 @@ const red = {
   "950":"#3e1715"
 };
 
-const orange = {
+export const orange = {
   "050":"#fff3ea",
   "100":"#ffe8d5",
   "200":"#ffd1ab",
@@ -51,7 +51,7 @@ const orange = {
   "950":"#3d2513"
 };
 
-const yellow = {
+export const yellow = {
   "050": "#fff9ea",
   "100": "#fff4d5",
   "200": "#ffe9ab",
@@ -65,7 +65,7 @@ const yellow = {
   "950": "#3d3112"
 };
 
-const green = {
+export const green = {
   "050": "#edf9ed",
   "100": "#daf3db",
   "200": "#b4e7b7",
@@ -79,7 +79,7 @@ const green = {
   "950": "#162f19"
 };
 
-const mint = {
+export const mint = {
   "050": "#edfaf7",
   "100": "#dbf5ef",
   "200": "#b7ebdf",
@@ -93,7 +93,7 @@ const mint = {
   "950": "#16312c"
 };
 
-const teal = {
+export const teal = {
   "050": "#eef9fa",
   "100": "#ddf4f6",
   "200": "#b9e8ed",
@@ -107,7 +107,7 @@ const teal = {
   "950": "#173033"
 };
 
-const cyan = {
+export const cyan = {
   "050": "#eff9fe",
   "100": "#def2fc",
   "200": "#bce6f9",
@@ -121,7 +121,7 @@ const cyan = {
   "950": "#182f38"
 };
 
-const blue = {
+export const blue = {
   "050": "#eff5ff",
   "100": "#dfebff",
   "200": "#bdd7ff",
@@ -135,7 +135,7 @@ const blue = {
   "950": "#19283c"
 };
 
-const indigo = {
+export const indigo = {
   "050": "#f5ecff",
   "100": "#ead9ff",
   "200": "#d3b4fe",
@@ -149,7 +149,7 @@ const indigo = {
   "950": "#24173a"
 };
 
-const purple = {
+export const purple = {
   "050": "#fbedfd",
   "100": "#f7dbfb",
   "200": "#eeb6f6",
@@ -163,7 +163,7 @@ const purple = {
   "950": "#321736"
 };
 
-const pink = {
+export const pink = {
   "050": "#ffedf0",
   "100": "#ffdbe1",
   "200": "#ffb7c4",
@@ -177,7 +177,7 @@ const pink = {
   "950": "#3d1720"
 };
 
-const brown = {
+export const brown = {
   "050": "#f8f2ee",
   "100": "#f1e4dd",
   "200": "#e3cabb",

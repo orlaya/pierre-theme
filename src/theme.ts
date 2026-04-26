@@ -144,13 +144,13 @@ export function makeTheme(name: string, kind: "light"|"dark", c: Roles): VSCodeT
       // ========================================
       // COMMENTS
       // ========================================
-      { scope: ["comment","punctuation.definition.comment"], settings: { foreground: c.syntax.comment } },
+      { scope: ["comment","punctuation.definition.comment"], settings: { foreground: c.syntax.comment, fontStyle: "italic" } },
       { scope: "comment markup.link", settings: { foreground: c.syntax.comment } },
 
       // ========================================
       // STRINGS
       // ========================================
-      { scope: ["string","constant.other.symbol"], settings: { foreground: c.syntax.string } },
+      { scope: ["string","constant.other.symbol"], settings: { foreground: c.syntax.string, fontStyle: "italic" } },
       { scope: ["punctuation.definition.string.begin","punctuation.definition.string.end"], settings: { foreground: c.syntax.string } },
 
       // ========================================
@@ -176,7 +176,8 @@ export function makeTheme(name: string, kind: "light"|"dark", c: Roles): VSCodeT
       // VARIABLES & IDENTIFIERS
       // ========================================
       { scope: ["variable","identifier","meta.definition.variable"], settings: { foreground: c.syntax.variable } },
-      { scope: ["variable.other.readwrite","meta.object-literal.key","support.variable.property","support.variable.object.process","support.variable.object.node"], settings: { foreground: c.syntax.variable } },
+      { scope: ["variable.other.readwrite","support.variable.property","support.variable.object.process","support.variable.object.node"], settings: { foreground: c.syntax.variable } },
+      { scope: "meta.object-literal.key", settings: { foreground: c.syntax.parameter } },
       { scope: "variable.language", settings: { foreground: c.syntax.namespace } },
       { scope: "variable.parameter.function", settings: { foreground: c.syntax.parameter } },
       { scope: "function.parameter", settings: { foreground: c.syntax.parameter } },
@@ -195,7 +196,7 @@ export function makeTheme(name: string, kind: "light"|"dark", c: Roles): VSCodeT
       // ========================================
       // TYPES & CLASSES
       // ========================================
-      { scope: ["support.type","entity.name.type","entity.name.class","storage.type"], settings: { foreground: c.syntax.type } },
+      { scope: ["support.type","entity.name.type","entity.name.class"], settings: { foreground: c.syntax.type } },
       { scope: ["support.class","entity.name.type.class"], settings: { foreground: c.syntax.type } },
       { scope: ["entity.name.class","variable.other.class.js","variable.other.class.ts"], settings: { foreground: c.syntax.type } },
       { scope: "entity.name.class.identifier.namespace.type", settings: { foreground: c.syntax.type } },
@@ -207,6 +208,7 @@ export function makeTheme(name: string, kind: "light"|"dark", c: Roles): VSCodeT
       // OPERATORS
       // ========================================
       { scope: "keyword.operator", settings: { foreground: c.syntax.punctuation } },
+      { scope: "keyword.operator.arrow", settings: { foreground: c.syntax.operator } },
       { scope: ["keyword.operator.logical","keyword.operator.bitwise","keyword.operator.channel"], settings: { foreground: c.syntax.operator } },
       { scope: ["keyword.operator.arithmetic","keyword.operator.comparison","keyword.operator.relational","keyword.operator.increment","keyword.operator.decrement"], settings: { foreground: c.syntax.operator } },
       { scope: "keyword.operator.assignment", settings: { foreground: c.syntax.operator } },
@@ -243,7 +245,7 @@ export function makeTheme(name: string, kind: "light"|"dark", c: Roles): VSCodeT
       { scope: "support.type.object.dom", settings: { foreground: c.syntax.operator } },
       { scope: ["support.variable.dom","support.variable.property.dom"], settings: { foreground: c.syntax.variable } },
       { scope: "support.variable.property.process", settings: { foreground: c.syntax.constant } },
-      { scope: "meta.property.object", settings: { foreground: c.syntax.variable } },
+      { scope: "meta.property.object", settings: { foreground: c.syntax.parameter } },
       { scope: "variable.parameter.function.js", settings: { foreground: c.syntax.variable } },
 
       // Template literals
