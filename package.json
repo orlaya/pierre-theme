@@ -44,16 +44,14 @@
     ]
   },
   "scripts": {
-    "build": "ts-node src/build.ts",
-    "test": "npm run build && ts-node src/test.ts",
-    "start": "nodemon --watch src --ext ts --exec npm run build",
-    "package": "ts-node src/package-vsix.ts",
-    "prepublishOnly": "npm run build"
+    "build": "bun run src/build.ts",
+    "test": "bun run build && bun run src/test.ts",
+    "start": "bun --watch src/build.ts",
+    "package": "bun run src/package-vsix.ts",
+    "prepublishOnly": "bun run build"
   },
   "devDependencies": {
     "@vscode/vsce": "^3.2.2",
-    "nodemon": "^3.1.11",
-    "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
   },
   "sideEffects": false,
